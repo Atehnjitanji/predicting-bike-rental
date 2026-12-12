@@ -1,6 +1,6 @@
 # Predicting hourly bike rental demand in Washington, D.C.
 
-Boston University · Questrom School of Business · BA810
+**Boston University · Questrom School of Business · BA810**
 
 How many bikes will riders rent across Washington, D.C., in a given hour? We compared 17 models and benchmarks to see how well calendar and weather data could support staffing and bike availability decisions.
 
