@@ -65,8 +65,6 @@ The [UCI Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+shar
    display(df.head())
    ```
 
-3. Stop after Section 10. The last two code cells mount Google Drive and export a PDF using a team-specific path. They are optional and can be skipped when running the analysis.
-
 To review the saved results without retraining, start at **Section 5** for the model comparison, confidence interval, feature importance and hourly errors.
 
 ## Team
